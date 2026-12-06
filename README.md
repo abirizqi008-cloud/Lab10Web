@@ -118,20 +118,24 @@ Jangan langsung menghapus `proses_form.php`, `mahasiswa.php`, atau `mobil.php`; 
 
 ## Menu Tambah
 
-![Menu Tambah](gambar/Gambar3.png)
+![Menu Tambah](gambar/gambar3.png)
 
 ## Menu Ubah
 
-![Menu Ubah](gambar/Gambar4.png)
+![Menu Ubah](gambar/gambar4.png)
 
 ## Menu Tambah (Sebelum di Tambahkan)
 
-![Tampilan Menu Tambah](gambar/Gambar5.png)
+![Tampilan Menu Tambah](gambar/gambar5.png)
 
 ## Sesudah di Tambahkan Artukel
 
-![Sudah di Tambahkan Artikel](gambar/Gambar6.png)
+![Sudah di Tambahkan Artikel](gambar/gambar6.png)
 
 ## Not Found
 
-![Not Found](gambar/Gambar6.png)
+![Not Found](gambar/gambar6.png)
+
+## Kesimpulan
+
+Praktikum 10 memberikan pemahaman tentang penerapan konsep PHP OOP dalam membangun aplikasi web modular. Melalui praktikum ini, kita belajar mengatur struktur folder dan file, menghubungkan aplikasi dengan database MySQL, serta membuat fitur CRUD (Create, Read, Update, Delete) untuk mengelola data artikel. Dengan demikian, aplikasi menjadi lebih terstruktur, mudah dikembangkan, dan dikelola.
